@@ -21,12 +21,12 @@ To proceed to the application settings, select "Settings", then "Privacy". Under
 ## False passwords 
 To add a fake passcode, open the "Show fakepasscodes" section as shown above. Then click on "Add False Passcode" to create a new password. For it, just like for normal code-password, you need to enter the password itself and then give it a name. As soon as this is done, the "Show False passwords code" option will show up your false password code.
 
-![](https://github.com/wrwrabbit/tdesktop/blob/master/wiki_images/passcode_list.png)
+![](https://github.com/wrwrabbit/tdesktop/blob/wiki/wiki_images/passcode_list_en.png)
 
 For further configuration, open the desired False Passcode and a menu will appear with the action settings for it.
 
-![](https://github.com/wrwrabbit/tdesktop/blob/master/wiki_images/passcode_example1.png)
-![](https://github.com/wrwrabbit/tdesktop/blob/master/wiki_images/passcode_example2.png)
+![](https://github.com/wrwrabbit/tdesktop/blob/wiki/wiki_images/passcode_example1_en.png)
+![](https://github.com/wrwrabbit/tdesktop/blob/wiki/wiki_images/passcode_example2_en.png)
 
 ## Password code storage
 Code passwords are stored in the file _tdata/key\_datas_. The salt for all passcode passwords is stored at the very beginning of the file, followed by the _local_ encrypted passcode. It is stored as a password encrypted with it. Next, the local code-password stores information about accounts, false code-passwords, their names and actions to them. This is followed by a set of encrypted _false_ cod-passwords in a manner similar to storing the local cod-password: takes the local cod-password, which is encrypted by the false cod-password. This allows using a false passcode to decrypt information about accounts, false passwords and their actions, as well as to understand what kind of code-password has been activated.

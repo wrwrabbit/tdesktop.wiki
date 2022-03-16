@@ -19,6 +19,9 @@ The source code of the application is [publicly available](https://github.com/wr
 ## How do I know the version of PTelegram?  
 To do this, enter PTelegram and open the settings menu. At the bottom of this window will be the version of the original Telegram. Clicking on the _About_ button below will open a window where you can see the version of PTelegram. The version will not be displayed if the login has been made with a false password code.
 
+![](https://github.com/wrwrabbit/tdesktop/blob/wiki/wiki_images/about_location_en.png)
+![](https://github.com/wrwrabbit/tdesktop/blob/wiki/wiki_images/about_version_en.png)
+
 ## Why is the PTelegram version displayed in the settings? This will nullify the application's masking and allow an attacker to know there is a modification in front of it.  
 The PTelegram version will be displayed only if the login was made with a valid passcode. If a false passcode is used to login, the version will be hidden.
 
